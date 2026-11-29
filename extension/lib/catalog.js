@@ -67,4 +67,5 @@ export const CATALOG = Object.freeze([
   {"id": "typecast", "name": "Typecast", "vendor": "Neosapience", "category": "audio", "domains": ["typecast.ai"]},
   {"id": "vrew", "name": "Vrew", "vendor": "VoyagerX", "category": "video", "domains": ["vrew.ai"]},
   {"id": "friendliai", "name": "FriendliAI", "vendor": "FriendliAI", "category": "api", "domains": ["friendli.ai"]},
+  {"id": "maritaca", "name": "Maritaca AI (Sabiá)", "vendor": "Maritaca AI", "category": "chat", "domains": ["maritaca.ai"]},
 ]);

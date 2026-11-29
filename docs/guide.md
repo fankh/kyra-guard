@@ -24,7 +24,7 @@ addresses; no real AI service appears in them.
 
 | Area | What happens |
 |---|---|
-| AI services | 65 known services, each allowed, warned about or blocked. You can add your own. |
+| AI services | 66 known services, each allowed, warned about or blocked. You can add your own. |
 | Messages | A message is checked against the data rules before it is sent on an AI site. |
 | Files | The text of attached text, Word, Excel and PowerPoint files is checked the same way. |
 | Data rules | 16 built-in rules and your own keyword or regular-expression rules. |

@@ -23,7 +23,7 @@ runs entirely in your browser.**
 
 ## What it does
 
-- **AI services**: 65 known services (ChatGPT, Claude, Gemini, Copilot, DeepSeek and others,
+- **AI services**: 66 known services (ChatGPT, Claude, Gemini, Copilot, DeepSeek and others,
   and Korean ones such as CLOVA X, Wrtn, A., Kanana, Upstage and Papago).
   Each can be allowed, warned about (a reason is asked first) or blocked. You can add your own.
 - **Messages**: before a message is sent on an AI site it is checked against the data rules.
