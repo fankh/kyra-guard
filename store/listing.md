@@ -42,7 +42,7 @@ Built-in data rules
 - Korean resident and foreigner registration numbers, passport, driver licence, mobile and landline phone, business and corporate registration numbers
 - Korean security markings (대외비, Ⅰ·Ⅱ·Ⅲ급 비밀)
 - Payment card numbers (with check-digit validation)
-- Private keys, AWS access keys, API keys and tokens (OpenAI, GitHub, GitLab, Slack, Google), JSON Web Tokens, written-out passwords
+- Private keys, AWS access keys, API keys and tokens (OpenAI, GitHub, GitLab, Slack, Google, Stripe, Hugging Face, npm), JSON Web Tokens, written-out passwords
 - E-mail addresses (off by default)
 - Your own rules: keywords or regular expressions
 
@@ -85,7 +85,7 @@ KYRA AI Guardrail Free는 민감한 데이터가 AI 서비스로 전송되지 �
 - 주민등록번호, 외국인등록번호, 여권번호, 운전면허번호, 휴대전화번호, 유선전화번호, 사업자등록번호, 법인등록번호
 - 보안 등급 표시(대외비, Ⅰ·Ⅱ·Ⅲ급 비밀)
 - 카드번호 (검증 번호 확인 포함)
-- 개인 키, AWS 액세스 키, API 키 및 토큰(OpenAI, GitHub, GitLab, Slack, Google), JWT 토큰, 기재된 비밀번호
+- 개인 키, AWS 액세스 키, API 키 및 토큰(OpenAI, GitHub, GitLab, Slack, Google, Stripe, Hugging Face, npm), JWT 토큰, 기재된 비밀번호
 - 이메일 주소 (기본값: 사용 안 함)
 - 사용자 규칙: 키워드 또는 정규식
 

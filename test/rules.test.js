@@ -50,6 +50,19 @@ describe('built-in rules', () => {
     assert.deepEqual(ids('the task-list is long, ask-me later'), []);
   });
 
+  it('finds Stripe, Hugging Face and npm tokens, but not look-alikes', () => {
+    assert.deepEqual(ids(`stripe sk_live_${'Fake0'.repeat(5)}`), ['api-token']);
+    assert.deepEqual(ids(`stripe rk_live_${'Fake0'.repeat(5)}`), ['api-token']);
+    assert.deepEqual(ids(`stripe sk_test_${'Fake0'.repeat(5)}`), []);
+    assert.deepEqual(ids('stripe sk_live_short'), []);
+    assert.deepEqual(ids(`hf token hf_${'FakeHf0'.repeat(5)}`), ['api-token']);
+    assert.deepEqual(ids(`hf token hf_${'x'.repeat(33)}`), []);
+    assert.deepEqual(ids(`npm token npm_${'FakeNpm0a'.repeat(4)}`), ['api-token']);
+    assert.deepEqual(ids(`npm token npm_${'x'.repeat(35)}`), []);
+    assert.deepEqual(ids(`npm token npm_${'x'.repeat(37)}`), []);
+    assert.deepEqual(ids('run npm_config_cache and hf_hub_download'), []);
+  });
+
   it('leaves e-mail addresses and business numbers alone unless they are turned on', () => {
     assert.deepEqual(ids('mail kim@example.com, 사업자 124-81-00998', defaults), []);
     assert.deepEqual(ids('mail kim@example.com'), ['email-address']);

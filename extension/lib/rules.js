@@ -126,7 +126,7 @@ export const BUILTIN_RULES = Object.freeze([
   {
     id: 'api-token', name: 'API key or token', nameKo: 'API 키 또는 토큰',
     category: 'CREDENTIALS', action: 'block',
-    regex: /(?<![A-Za-z0-9_-])(?:sk-[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{40,}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35}|glpat-[A-Za-z0-9_-]{20,})/g,
+    regex: /(?<![A-Za-z0-9_-])(?:sk-[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{40,}|xox[abprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{35}|glpat-[A-Za-z0-9_-]{20,}|[rs]k_live_[A-Za-z0-9]{20,}|hf_[A-Za-z0-9]{34,}|npm_[A-Za-z0-9]{36}(?![A-Za-z0-9]))/g,
   },
   {
     id: 'json-web-token', name: 'JSON Web Token', nameKo: 'JWT 토큰',

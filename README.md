@@ -69,7 +69,7 @@ The settings page opens after install.
 | Corporate registration number (KR) | Off | format and check digit |
 | Private key | Block | PEM header |
 | AWS access key | Block | format |
-| API key or token (OpenAI, GitHub, GitLab, Slack, Google) | Block | format |
+| API key or token (OpenAI, GitHub, GitLab, Slack, Google, Stripe, Hugging Face, npm) | Block | format |
 | JSON Web Token | Warn | format |
 | Password written out (`password: ...`, `비밀번호=...`) | Warn | format |
 | Security marking (KR): 대외비, Ⅰ·Ⅱ·Ⅲ급 비밀, 군사기밀 | Warn | the marking itself |
